@@ -177,12 +177,6 @@ App.java
 
 ---
 
-## 📸 Screenshots
-
-> Add your JavaFX UI screenshots here.
-
----
-
 ## 👨‍💻 Developer
 
 **Bekir Yıldız**  
